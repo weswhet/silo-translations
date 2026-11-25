@@ -21322,6 +21322,18 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "playlists.finished": {
+    "source": "f2b0dd05deca0a3c",
+    "value": "6e5691d2ff5415db",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "playlists.paused": {
+    "source": "dd321ea2fbf5d66a",
+    "value": "c8f008fc22e8f0aa",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "playlists.title": {
     "source": "026197c9696dd172",
     "value": "1456c38774715417",

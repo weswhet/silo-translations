@@ -21340,6 +21340,18 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "playlists.finished": {
+    "source": "f2b0dd05deca0a3c",
+    "value": "6c305249df5caa96",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "playlists.paused": {
+    "source": "dd321ea2fbf5d66a",
+    "value": "98270bd31dfb4c42",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "playlists.title": {
     "source": "026197c9696dd172",
     "value": "8c01226905334f85",
