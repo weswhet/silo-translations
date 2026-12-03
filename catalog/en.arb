@@ -24249,6 +24249,27 @@
       "android"
     ]
   },
+  "player.externalDisplay.playing": "Playing on External Display",
+  "@player.externalDisplay.playing": {
+    "description": "Apple iOS: shown on the iPhone or iPad screen in place of the video while the video plays full screen on a connected external display, such as a TV, monitor or display glasses. The playback controls stay on the iPhone or iPad.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "player.externalDisplay.showOnDevice": "Show Video on This Device",
+  "@player.externalDisplay.showOnDevice": {
+    "description": "Apple iOS: screen reader label of the external display button in the iPhone and iPad video player while the video plays full screen on a connected external display. Choosing it brings the video back to the iPhone or iPad, and the external display mirrors the screen again.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "player.externalDisplay.showOnDisplay": "Show Video on External Display",
+  "@player.externalDisplay.showOnDisplay": {
+    "description": "Apple iOS: screen reader label of the external display button in the iPhone and iPad video player while the video plays on the device and mirrors to a connected external display. Choosing it plays the video full screen on the external display.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "player.eyebrow.episode": "S{season}:E{episode}",
   "@player.eyebrow.episode": {
     "description": "Android TV: player; season and episode code in the small line above the episode title, such as \"SEVERANCE · S2:E4\". {season}: season number; {episode}: episode number. Apple iOS/tvOS/macOS: season and episode code on the Up Next panel's next-episode card. Roku: the episode's code beside its title on the Up Next panel, and in the player's title when the episode has no title of its own.",
